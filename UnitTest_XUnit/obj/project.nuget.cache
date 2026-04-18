@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "+FdlUqhmSKM=",
+  "dgSpecHash": "Xioh51sAijQ=",
   "success": true,
-  "projectFilePath": "C:\\Development\\CoreOps 2026\\Unit Test C#\\UnitTest_XUnit\\UnitTest_XUnit\\UnitTest_XUnit.csproj",
+  "projectFilePath": "C:\\Development\\CoreOps 2026\\My projects 2026\\Unit Test C#\\UnitTest_XUnit\\UnitTest_XUnit\\UnitTest_XUnit.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\JoretoUbisse(Lubanzi\\.nuget\\packages\\microsoft.codecoverage\\17.8.0\\microsoft.codecoverage.17.8.0.nupkg.sha512",
     "C:\\Users\\JoretoUbisse(Lubanzi\\.nuget\\packages\\microsoft.net.test.sdk\\17.8.0\\microsoft.net.test.sdk.17.8.0.nupkg.sha512",
